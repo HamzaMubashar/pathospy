@@ -1,0 +1,206 @@
+name: pathospy
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.6
+  flutter_screenutil: ^5.9.3
+  flutter_carousel_widget: ^2.3.0
+  buttons_tabbar: ^1.3.13
+  flutter_toggle_tab: ^1.4.1
+  super_context_menu: ^0.8.20
+  firebase_auth: ^6.0.0
+  firebase_core: ^4.0.0
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+  image_picker: ^1.1.2
+  http: ^1.5.0
+  url_launcher: ^6.3.2
+  
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^3.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/countries.json
+    # - assets/images/follow_me.png
+    - assets/images/p_icon.png
+    - assets/images/decorative.png
+    - assets/images/email_icon.png
+    - assets/images/email2_icon.png
+    - assets/images/arrow_down_icon.png
+    - assets/images/password_icon.png
+    - assets/images/search_icon.png
+    - assets/images/notify_icon.png
+    - assets/images/notify2_icon.png
+    - assets/images/bookmark_icon.png
+    - assets/images/cart_icon.png
+    - assets/images/home_icon.png
+    - assets/images/glasses_icon.png
+    - assets/images/edit_icon.png
+    - assets/images/profile_icon.png
+    - assets/images/like_icon.png
+    - assets/images/dislike_icon.png
+    - assets/images/plane_icon.png
+    - assets/images/plus_icon.png
+    - assets/images/flight_icon.png
+    - assets/images/temp_icon.png
+    - assets/images/pd_icon.png
+    - assets/images/emg_icon.png
+    - assets/images/switzerland_icon.png
+    - assets/images/verified_icon.png
+    - assets/images/logout_icon.png
+    - assets/images/anthem_icon.png
+    - assets/images/currency_icon.png
+    - assets/images/language_icon.png
+    - assets/images/language2_icon.png
+    - assets/images/motto_icon.png
+    - assets/images/population_icon.png
+    - assets/images/clock_icon.png
+    - assets/images/star_icon.png
+    - assets/images/person_icon.png
+    - assets/images/d_like_icon.png
+    - assets/images/refresh_icon.png
+    - assets/images/app_icon.png
+    - assets/images/yt_icon.png
+    - assets/images/drop_down_icon.png
+    - assets/images/bioSafety_icon.png
+    - assets/images/pathogens_icon.png
+    - assets/images/pharmaceutical _icon.png
+    - assets/images/regulation_icon.png
+    - assets/images/whatsapp_icon.png
+    - assets/images/appstore_icon.png
+    - assets/images/browse_icon.png
+    - assets/images/location_icon.png
+    - assets/images/thermostate_icon.png
+    - assets/images/appearence_icon.png
+    - assets/images/notes_icon.png
+    - assets/images/virtual_tour.png
+    - assets/images/arrow_forward_icon.png
+    - assets/images/insta_icon.png
+    - assets/images/x_icon.png
+    - assets/images/fb_icon.png
+    - assets/images/in_icon.png
+    - assets/images/youtube_icon.png
+    - assets/images/3_dots_icon.png
+    - assets/images/apple.png
+    - assets/images/google.png
+    - assets/images/meta.png
+    - assets/images/heli.png
+    - assets/images/person.png
+    - assets/images/bag.png
+    - assets/images/mary_blake.png
+    - assets/images/mary_blake_img.png
+    - assets/images/switzerland_1.jpg
+    - assets/images/switzerland_2.png
+    - assets/images/switzerland_3.png
+    - assets/images/switzerland_4.png
+    - assets/images/switzerland_5.png
+    - assets/images/switzerland_6.png
+    - assets/images/switzerland_7.png
+    - assets/images/medkit.png
+    - assets/images/e_book.png
+    - assets/images/iata.png
+    - assets/images/tips.png
+    - assets/images/polygon.png
+    - assets/images/currency.png
+    - assets/images/australia_icon.png
+    - assets/images/argentina_icon.png
+    - assets/images/armenia_icon.png
+    - assets/images/app_icon.png
+    - assets/images/refresh_icon.png
+    - assets/images/d_like_icon.png
+    - assets/images/person_icon.png
+
+
+
+
+
+
+    
+
+
+    
+
+
+
+   
+
+    
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Cocogoose Pro
+      fonts:
+        - asset: assets/fonts/CocogooseProLight.otf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

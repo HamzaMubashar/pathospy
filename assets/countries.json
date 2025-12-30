@@ -1,0 +1,1640 @@
+{
+  "Pakistan": {
+    "motto": "Faith, Unity, Discipline",
+    "anthem": "Qaumi Tarana",
+    "president": "Shahbaz Sharif",
+    "science_tech": "Pakistan has invested in nuclear energy, space research, and digital transformation...",
+    "healthcare": {
+      "description": "Pakistan's healthcare is improving with new private hospitals.and it is very beautiful country..",
+      "rank": "120",
+      "ambulance": "1122"
+    },
+    "safety": {
+      "police": "15",
+      "rank": "90",
+      "description": "Pakistan faces challenges with safety but urban areas are improving...."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Careem",
+          "Uber",
+          "Yango"
+        ],
+        "websites": [
+          "https://careem.com",
+          "https://uber.com",
+          "https://yango.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Pakwheels",
+        "Kayak",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https:/pakwheels.com",
+        "",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Punjab MetroBus",
+        "Bykea"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com",
+        "Airbnb"
+      ],
+      "websites": [
+        "https://booking.com",
+        "https://airbnb.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Daraz",
+        "ShopHive",
+        "iShopping",
+        "Shopify"
+      ],
+      "websites": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Foodpanda",
+        "Cheetay",
+        "Uber Eats"
+      ],
+      "websites": [
+        "https://www.foodpanda.pk",
+        "",
+        ""
+      ]
+    },
+    "sim_networks": [
+      "Jazz",
+      "Telenor",
+      "Zong",
+      "Ufone"
+    ]
+  },
+  "India": {
+    "motto": "Satyameva Jayate",
+    "anthem": "Jana Gana Mana",
+    "president": "Narindar Modi",
+    "science_tech": "India is advancing in space exploration (ISRO), IT outsourcing, and nuclear power. It is a global leader in pharmaceuticals and software development.",
+    "healthcare": {
+      "description": "India has a vast healthcare system with both public and private hospitals. The quality varies widely, but urban areas have world-class facilities.",
+      "rank": "112",
+      "ambulance": "102"
+    },
+    "safety": {
+      "police": "100",
+      "rank": "130",
+      "description": "Safety varies widely across regions. Large cities have better law enforcement, but rural areas face challenges."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Ola",
+          "Uber"
+        ],
+        "websites": [
+          "https://www.olacabs.com",
+          "https://www.uber.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "ZoomCar"
+      ],
+      "websites": [
+        "https://www.zoomcar.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "IRCTC Rail Connect",
+        "RedBus"
+      ],
+      "websites": [
+        "https://www.irctc.co.in",
+        "https://www.redbus.in"
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Oyo",
+        "MakeMyTrip",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://www.oyorooms.com",
+        "https://www.makemytrip.com",
+        "https://www.booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Amazon India",
+        "Flipkart",
+        "Snapdeal"
+      ],
+      "websites": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Swiggy",
+        "Zomato",
+        "Faasos"
+      ],
+      "websites": [
+        "https://www.swiggy.com",
+        "https://www.zomato.com",
+        "https://www.faasos.com"
+      ]
+    },
+    "sim_networks": [
+      "Airtel",
+      "Jio",
+      "Vodafone Idea"
+    ]
+  },
+  "China": {
+    "motto": "Serve the People",
+    "anthem": "March of the Volunteers",
+    "president": "Xi Jinping",
+    "science_tech": "China is a global leader in 5G, artificial intelligence, space exploration, and renewable energy innovation...",
+    "healthcare": {
+      "description": "China has a vast healthcare system with both traditional Chinese medicine and modern hospitals...",
+      "rank": "64",
+      "ambulance": "120"
+    },
+    "safety": {
+      "police": "110",
+      "rank": "50",
+      "description": "China is generally considered safe with strict law enforcement and low street crime in most urban areas..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "DiDi",
+          "Meituan Taxi",
+          "Caocao"
+        ],
+        "websites": [
+          "https://www.didiglobal.com",
+          "https://meituan.com",
+          "https://caocao.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "eHi Car Services",
+        "CAR Inc.",
+        "Shouqi Car Rental"
+      ],
+      "websites": [
+        "https://en.1hai.cn",
+        "https://ir.car-inc.cn",
+        "https://www.shouqi.com.cn"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Beijing Subway",
+        "Shanghai Metro"
+      ],
+      "websites": [
+        "https://www.bjsubway.com",
+        "https://service.shmetro.com"
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Trip.com",
+        "Airbnb"
+      ],
+      "websites": [
+        "https://trip.com",
+        "https://airbnb.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Alibaba",
+        "JD.com",
+        "Taobao",
+        "Pinduoduo"
+      ],
+      "websites": [
+        "https://alibaba.com",
+        "https://jd.com",
+        "https://taobao.com",
+        "https://pinduoduo.com"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Meituan Waimai",
+        "Ele.me",
+        "JD Daojia"
+      ],
+      "websites": [
+        "https://waimai.meituan.com",
+        "https://ele.me",
+        "https://jdhome.com"
+      ]
+    },
+    "sim_networks": [
+      "China Mobile",
+      "China Unicom",
+      "China Telecom"
+    ]
+  },
+  "United States": {
+  "motto": "In God We Trust",
+  "anthem": "The Star-Spangled Banner",
+  "president": "Joe Biden",
+  "science_tech": "The USA is a world leader in technology, space exploration (NASA, SpaceX), AI research, and biomedical innovations...",
+  "healthcare": {
+    "description": "The US healthcare system is advanced but expensive, with world-class hospitals and private insurance dominance...",
+    "rank": "37",
+    "ambulance": "911"
+  },
+  "safety": {
+    "police": "911",
+    "rank": "54",
+    "description": "Safety varies across states; urban areas may have crime concerns but emergency response is strong..."
+  },
+  "services": {
+    "taxi": {
+      "apps": [
+        "Uber",
+        "Lyft"
+      ],
+      "websites": [
+        "https://uber.com",
+        "https://lyft.com"
+      ]
+    }
+  },
+  "car_rental": {
+    "apps": [
+      "Hertz",
+      "Enterprise",
+      "Avis"
+    ],
+    "websites": [
+      "https://hertz.com",
+      "https://enterprise.com",
+      "https://avis.com"
+    ]
+  },
+  "public_transport": {
+    "apps": [
+      "Moovit",
+      "Transit"
+    ],
+    "websites": [
+      "https://wmata.com",
+      "https://mta.info"
+    ]
+  },
+  "hotels": {
+    "apps": [
+      "Booking.com",
+      "Expedia"
+    ],
+    "websites": [
+      "https://booking.com",
+      "https://expedia.com"
+    ]
+  },
+  "online_stores": {
+    "apps": [
+      "Amazon",
+      "Walmart",
+      "Target",
+      "eBay"
+    ],
+    "websites": [
+      "https://amazon.com",
+      "https://walmart.com",
+      "https://target.com",
+      "https://ebay.com"
+    ]
+  },
+  "food_delivery": {
+    "apps": [
+      "DoorDash",
+      "Uber Eats",
+      "Grubhub"
+    ],
+    "websites": [
+      "https://doordash.com",
+      "https://ubereats.com",
+      "https://grubhub.com"
+    ]
+  },
+  "sim_networks": [
+    "AT&T",
+    "Verizon",
+    "T-Mobile"
+  ]
+},
+
+"Indonesia": {
+  "motto": "Unity in Diversity",
+  "anthem": "Indonesia Raya",
+  "president": "Joko Widodo",
+  "science_tech": "Indonesia is investing in digital startups, fintech, and renewable energy while developing a growing space program...",
+  "healthcare": {
+    "description": "Indonesia has a universal health coverage system (BPJS), with improvements in urban areas...",
+    "rank": "92",
+    "ambulance": "118"
+  },
+  "safety": {
+    "police": "110",
+    "rank": "70",
+    "description": "Indonesia is generally safe, but natural disasters and traffic issues pose risks..."
+  },
+  "services": {
+    "taxi": {
+      "apps": [
+        "Gojek",
+        "Grab"
+      ],
+      "websites": [
+        "https://gojek.com",
+        "https://grab.com"
+      ]
+    }
+  },
+  "car_rental": {
+    "apps": [
+      "Traveloka",
+      "TRAC Astra Rent a Car"
+    ],
+    "websites": [
+      "https://traveloka.com",
+      "https://trac.astra.co.id"
+    ]
+  },
+  "public_transport": {
+    "apps": [
+      "JakLingko",
+      "Gojek Transport"
+    ],
+    "websites": [
+      "https://jaklingko.id",
+      ""
+    ]
+  },
+  "hotels": {
+    "apps": [
+      "Agoda",
+      "Traveloka"
+    ],
+    "websites": [
+      "https://agoda.com",
+      "https://traveloka.com"
+    ]
+  },
+  "online_stores": {
+    "apps": [
+      "Tokopedia",
+      "Shopee",
+      "Bukalapak"
+    ],
+    "websites": [
+      "https://tokopedia.com",
+      "https://shopee.co.id",
+      "https://bukalapak.com"
+    ]
+  },
+  "food_delivery": {
+    "apps": [
+      "GoFood",
+      "GrabFood"
+    ],
+    "websites": [
+      "https://gojek.com/gofood",
+      "https://food.grab.com"
+    ]
+  },
+  "sim_networks": [
+    "Telkomsel",
+    "XL Axiata",
+    "Indosat Ooredoo"
+  ]
+},
+
+"Brazil": {
+  "motto": "Order and Progress",
+  "anthem": "Hino Nacional Brasileiro",
+  "president": "Luiz Inácio Lula da Silva",
+  "science_tech": "Brazil is developing in biotechnology, agriculture technology, aerospace, and renewable energy...",
+  "healthcare": {
+    "description": "Brazil provides free universal healthcare (SUS) with strong urban hospitals but rural areas struggle...",
+    "rank": "77",
+    "ambulance": "192"
+  },
+  "safety": {
+    "police": "190",
+    "rank": "126",
+    "description": "Brazil faces high urban crime but tourist and business zones have strong security presence..."
+  },
+  "services": {
+    "taxi": {
+      "apps": [
+        "99",
+        "Uber"
+      ],
+      "websites": [
+        "https://99app.com",
+        "https://uber.com"
+      ]
+    }
+  },
+  "car_rental": {
+    "apps": [
+      "Localiza",
+      "Movida",
+      "Unidas"
+    ],
+    "websites": [
+      "https://localiza.com",
+      "https://movida.com.br",
+      "https://unidas.com.br"
+    ]
+  },
+  "public_transport": {
+    "apps": [
+      "Moovit",
+      "Quicko"
+    ],
+    "websites": [
+      "https://moovitapp.com",
+      "https://quicko.com.br"
+    ]
+  },
+  "hotels": {
+    "apps": [
+      "Booking.com",
+      "Airbnb"
+    ],
+    "websites": [
+      "https://booking.com",
+      "https://airbnb.com"
+    ]
+  },
+  "online_stores": {
+    "apps": [
+      "Mercado Livre",
+      "Americanas",
+      "Magazine Luiza"
+    ],
+    "websites": [
+      "https://mercadolivre.com.br",
+      "https://americanas.com.br",
+      "https://magazineluiza.com.br"
+    ]
+  },
+  "food_delivery": {
+    "apps": [
+      "iFood",
+      "Rappi",
+      "Uber Eats"
+    ],
+    "websites": [
+      "https://ifood.com.br",
+      "https://rappi.com.br",
+      "https://ubereats.com"
+    ]
+  },
+  "sim_networks": [
+    "Vivo",
+    "Claro",
+    "TIM",
+    "Oi"
+  ]
+},
+
+"Bangladesh": {
+  "motto": "Joy Bangla",
+  "anthem": "Amar Shonar Bangla",
+  "president": "Mohammed Shahabuddin",
+  "science_tech": "Bangladesh is growing in ICT, renewable energy, and mobile financial technologies...",
+  "healthcare": {
+    "description": "Bangladesh healthcare is improving with more private hospitals but faces rural healthcare challenges...",
+    "rank": "133",
+    "ambulance": "199"
+  },
+  "safety": {
+    "police": "999",
+    "rank": "84",
+    "description": "Bangladesh is generally safe, though urban congestion and traffic are challenges..."
+  },
+  "services": {
+    "taxi": {
+      "apps": [
+        "Pathao",
+        "Uber"
+      ],
+      "websites": [
+        "https://pathao.com",
+        "https://uber.com"
+      ]
+    }
+  },
+  "car_rental": {
+    "apps": [
+      "Obhai",
+      "Chalo"
+    ],
+    "websites": [
+      "https://obhailimited.com",
+      "https://chalo.com.bd"
+    ]
+  },
+  "public_transport": {
+    "apps": [
+      "Shohoz",
+      "Pathao Ride"
+    ],
+    "websites": [
+      "https://shohoz.com",
+      "https://pathao.com"
+    ]
+  },
+  "hotels": {
+    "apps": [
+      "Agoda",
+      "Booking.com"
+    ],
+    "websites": [
+      "https://agoda.com",
+      "https://booking.com"
+    ]
+  },
+  "online_stores": {
+    "apps": [
+      "Daraz",
+      "Pickaboo",
+      "AjkerDeal"
+    ],
+    "websites": [
+      "https://daraz.com.bd",
+      "https://pickaboo.com",
+      "https://ajkerdeal.com"
+    ]
+  },
+  "food_delivery": {
+    "apps": [
+      "Foodpanda",
+      "HungryNaki",
+      "Pathao Food"
+    ],
+    "websites": [
+      "https://foodpanda.com.bd",
+      "https://hungrynaki.com",
+      "https://pathao.com/food"
+    ]
+  },
+  "sim_networks": [
+    "Grameenphone",
+    "Robi",
+    "Banglalink",
+    "Teletalk"
+  ]
+},
+  "Nigeria": {
+    "motto": "Unity and Faith, Peace and Progress",
+    "anthem": "Arise, O Compatriots",
+    "president": "Bola Ahmed Tinubu",
+    "science_tech": "Nigeria is growing in fintech, agriculture technology, and renewable energy research...",
+    "healthcare": {
+      "description": "Nigeria's healthcare is developing with both government and private sector efforts...",
+      "rank": "145",
+      "ambulance": "112"
+    },
+    "safety": {
+      "police": "112",
+      "rank": "110",
+      "description": "Safety varies across regions, with urban areas offering better security..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Bolt",
+          "Uber",
+          "InDriver"
+        ],
+        "websites": [
+          "https://bolt.eu",
+          "https://uber.com",
+          "https://indriver.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Travelstart",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://rentalcars.com",
+        ""
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Lagos BRT",
+        "GIGM"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Jumia Travel",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://travel.jumia.com",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Jumia",
+        "Konga",
+        "PayPorte"
+      ],
+      "websites": [
+        "https://jumia.com",
+        "https://konga.com",
+        ""
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Jumia Food",
+        "Bolt Food"
+      ],
+      "websites": [
+        "https://food.jumia.com",
+        ""
+      ]
+    },
+    "sim_networks": [
+      "MTN",
+      "Airtel",
+      "Glo",
+      "9mobile"
+    ]
+  },
+  "Japan": {
+    "motto": "Peace and Progress",
+    "anthem": "Kimigayo",
+    "president": "Prime Minister Fumio Kishida",
+    "science_tech": "Japan leads in robotics, automobiles, AI, and high-speed rail technology...",
+    "healthcare": {
+      "description": "Japan has one of the best healthcare systems in the world...",
+      "rank": "10",
+      "ambulance": "119"
+    },
+    "safety": {
+      "police": "110",
+      "rank": "5",
+      "description": "Japan is among the safest countries in the world with very low crime..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "JapanTaxi",
+          "DiDi",
+          "Uber"
+        ],
+        "websites": [
+          "https://japantaxi.jp",
+          "https://didiglobal.com",
+          "https://uber.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Nippon Rent-A-Car",
+        "Toyota Rent-a-Car"
+      ],
+      "websites": [
+        "https://www.toyotarentacar.net",
+        "https://www.nipponrentacar.co.jp"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "JR East",
+        "HyperDia"
+      ],
+      "websites": [
+        "https://www.jreast.co.jp",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Rakuten Travel",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://travel.rakuten.com",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Rakuten",
+        "Amazon Japan",
+        "Mercari"
+      ],
+      "websites": [
+        "https://rakuten.co.jp",
+        "https://amazon.co.jp",
+        "https://mercari.com"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Uber Eats",
+        "Demae-can"
+      ],
+      "websites": [
+        "https://www.ubereats.com/jp",
+        "https://demae-can.com"
+      ]
+    },
+    "sim_networks": [
+      "NTT Docomo",
+      "SoftBank",
+      "au",
+      "Rakuten Mobile"
+    ]
+  },
+  "Russia": {
+    "motto": "Strength in Unity",
+    "anthem": "State Anthem of the Russian Federation",
+    "president": "Vladimir Putin",
+    "science_tech": "Russia is known for space exploration, military technology, and energy innovations...",
+    "healthcare": {
+      "description": "Healthcare in Russia is mixed with public and private services...",
+      "rank": "95",
+      "ambulance": "103"
+    },
+    "safety": {
+      "police": "102",
+      "rank": "70",
+      "description": "Safety varies, with larger cities being safer than remote areas..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Yandex Go",
+          "Uber Russia"
+        ],
+        "websites": [
+          "https://taxi.yandex.com",
+          ""
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Rentmotors",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://rentmotors.ru",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Yandex Metro",
+        "Moscow Transport"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Ostrovok",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://ostrovok.ru",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Wildberries",
+        "Ozon",
+        "AliExpress Russia"
+      ],
+      "websites": [
+        "https://wildberries.ru",
+        "https://ozon.ru",
+        "https://aliexpress.ru"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Yandex Eats",
+        "Delivery Club"
+      ],
+      "websites": [
+        "https://eda.yandex",
+        "https://delivery-club.ru"
+      ]
+    },
+    "sim_networks": [
+      "MTS",
+      "Beeline",
+      "MegaFon",
+      "Tele2"
+    ]
+  },
+  "Mexico": {
+    "motto": "The Homeland is First",
+    "anthem": "Himno Nacional Mexicano",
+    "president": "Andrés Manuel López Obrador",
+    "science_tech": "Mexico is advancing in aerospace, biotechnology, and renewable energy...",
+    "healthcare": {
+      "description": "Mexico offers a mix of private and public healthcare services...",
+      "rank": "70",
+      "ambulance": "911"
+    },
+    "safety": {
+      "police": "911",
+      "rank": "100",
+      "description": "Safety is a concern in some regions, though tourist areas are generally secure..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "DiDi",
+          "Uber",
+          "Cabify"
+        ],
+        "websites": [
+          "https://didiglobal.com",
+          "https://uber.com",
+          "https://cabify.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Hertz",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://hertz.com",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Mexico City Metro",
+        "ADO Bus"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Despegar",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://despegar.com.mx",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Mercado Libre",
+        "Amazon Mexico",
+        "Linio"
+      ],
+      "websites": [
+        "https://mercadolibre.com.mx",
+        "https://amazon.com.mx",
+        "https://linio.com.mx"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Uber Eats",
+        "Rappi",
+        "Didi Food"
+      ],
+      "websites": [
+        "https://www.ubereats.com/mx",
+        "https://rappi.com.mx",
+        "https://didiglobal.com"
+      ]
+    },
+    "sim_networks": [
+      "Telcel",
+      "Movistar",
+      "AT&T Mexico"
+    ]
+  },
+  "Ethiopia": {
+    "motto": "Diversity in Unity",
+    "anthem": "March Forward, Dear Mother Ethiopia",
+    "president": "Sahle-Work Zewde",
+    "science_tech": "Ethiopia is investing in agriculture technology, renewable energy, and digitalization...",
+    "healthcare": {
+      "description": "Ethiopia is developing its healthcare infrastructure with international support...",
+      "rank": "140",
+      "ambulance": "907"
+    },
+    "safety": {
+      "police": "991",
+      "rank": "120",
+      "description": "Safety concerns exist in some areas, but cities are relatively stable..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Ride",
+          "ZayRide"
+        ],
+        "websites": [
+          "https://ride.et",
+          "https://zayride.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Ethio Car Rental",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://ethiocarrental.com",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Addis Ababa Light Rail",
+        "Sheger Bus"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Jumia Travel",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://travel.jumia.com",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Jumia Ethiopia",
+        "Qefira"
+      ],
+      "websites": [
+        "https://jumia.com.et",
+        "https://qefira.com"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Deliver Addis",
+        "Jumia Food"
+      ],
+      "websites": [
+        "https://deliveraddis.com",
+        "https://food.jumia.com"
+      ]
+    },
+    "sim_networks": [
+      "Ethio Telecom",
+      "Safaricom Ethiopia"
+    ]
+  },
+  "Australia": {
+    "motto": "Advance Australia Fair",
+    "anthem": "Advance Australia Fair",
+    "president": "Prime Minister Anthony Albanese",
+    "science_tech": "Australia is strong in medical research, renewable energy, space, and mining technologies...",
+    "healthcare": {
+      "description": "Australia has one of the best healthcare systems with Medicare and private hospitals...",
+      "rank": "12",
+      "ambulance": "000"
+    },
+    "safety": {
+      "police": "000",
+      "rank": "15",
+      "description": "Australia is considered very safe with low crime rates..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "13Cabs",
+          "Uber",
+          "Ola"
+        ],
+        "websites": [
+          "https://13cabs.com.au",
+          "https://uber.com",
+          "https://ola.com.au"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Hertz",
+        "Budget",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://hertz.com.au",
+        "https://budget.com.au",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Opal Travel",
+        "PTV",
+        "TransLink"
+      ],
+      "websites": [
+        "https://transportnsw.info",
+        "https://ptv.vic.gov.au",
+        "https://translink.com.au"
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Wotif",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://wotif.com",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Catch",
+        "Kogan",
+        "Amazon AU"
+      ],
+      "websites": [
+        "https://catch.com.au",
+        "https://kogan.com",
+        "https://amazon.com.au"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Uber Eats",
+        "Menulog",
+        "Deliveroo"
+      ],
+      "websites": [
+        "https://ubereats.com/au",
+        "https://menulog.com.au",
+        "https://deliveroo.com.au"
+      ]
+    },
+    "sim_networks": [
+      "Telstra",
+      "Optus",
+      "Vodafone Australia"
+    ]
+  },
+  "Argentina": {
+    "motto": "En unión y libertad (In unity and freedom)",
+    "anthem": "Himno Nacional Argentino",
+    "president": "Javier Milei",
+    "science_tech": "Argentina invests in space research, nuclear technology, and agriculture science...",
+    "healthcare": {
+      "description": "Argentina has a universal healthcare system with both public and private hospitals...",
+      "rank": "65",
+      "ambulance": "107"
+    },
+    "safety": {
+      "police": "911",
+      "rank": "95",
+      "description": "Safety issues exist in urban centers, but tourist areas are relatively safe..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "BA Taxi",
+          "Uber",
+          "Cabify"
+        ],
+        "websites": [
+          "https://bataxi.com",
+          "https://uber.com",
+          "https://cabify.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Hertz",
+        "Localiza",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://hertz.com",
+        "https://localiza.com",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "BA Subte",
+        "Moovit"
+      ],
+      "websites": [
+        "https://subte.com.ar",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Despegar",
+        "Booking.com"
+      ],
+      "websites": [
+        "https://despegar.com",
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Mercado Libre",
+        "Garbarino",
+        "Musimundo"
+      ],
+      "websites": [
+        "https://mercadolibre.com.ar",
+        "https://garbarino.com",
+        "https://musimundo.com"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "PedidosYa",
+        "Uber Eats"
+      ],
+      "websites": [
+        "https://pedidosya.com.ar",
+        "https://ubereats.com"
+      ]
+    },
+    "sim_networks": [
+      "Movistar",
+      "Claro",
+      "Personal"
+    ]
+  },
+  "Albania": {
+    "motto": "Ti, Shqipëri, më jep nder (You, Albania, give me honor)",
+    "anthem": "Himni i Flamurit",
+    "president": "Bajram Begaj",
+    "science_tech": "Albania is developing in IT, energy, and digital innovation...",
+    "healthcare": {
+      "description": "Albania has a basic healthcare system with ongoing improvements...",
+      "rank": "100",
+      "ambulance": "127"
+    },
+    "safety": {
+      "police": "129",
+      "rank": "80",
+      "description": "Albania is generally safe for tourists with minor petty crimes..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Speed Taxi",
+          "Taxi Tirana"
+        ],
+        "websites": [
+          "https://speedtaxi.al",
+          ""
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Europcar",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://europcar.com",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Tirana Bus",
+        "Moovit"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com",
+        "Airbnb"
+      ],
+      "websites": [
+        "https://booking.com",
+        "https://airbnb.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Aladini",
+        "Dyqan Taxi"
+      ],
+      "websites": [
+        "https://aladinit.com",
+        "https://dyqanTaxi.com"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Baboon",
+        "Uber Eats"
+      ],
+      "websites": [
+        "https://baboon.al",
+        ""
+      ]
+    },
+    "sim_networks": [
+      "Vodafone Albania",
+      "Telekom Albania",
+      "Albtelecom"
+    ]
+  },
+  "American Samoa": {
+    "motto": "Samoa, Let God Be First",
+    "anthem": "The Banner of Freedom",
+    "president": "Governor Lemanu Peleti Mauga",
+    "science_tech": "American Samoa is developing in renewable energy and marine research...",
+    "healthcare": {
+      "description": "Healthcare services are limited but improving with U.S. support...",
+      "rank": "150",
+      "ambulance": "911"
+    },
+    "safety": {
+      "police": "911",
+      "rank": "85",
+      "description": "Generally safe with small community-based living..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [],
+        "websites": []
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Avis",
+        "Budget"
+      ],
+      "websites": [
+        "https://avis.com",
+        "https://budget.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Aiga Bus"
+      ],
+      "websites": [
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com"
+      ],
+      "websites": [
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [],
+      "websites": []
+    },
+    "food_delivery": {
+      "apps": [],
+      "websites": []
+    },
+    "sim_networks": [
+      "BlueSky",
+      "ASTCA"
+    ]
+  },
+  "Andorra": {
+    "motto": "Virtus Unita Fortior (United virtue is stronger)",
+    "anthem": "El Gran Carlemany",
+    "president": "Xavier Espot Zamora (Head of Government)",
+    "science_tech": "Andorra is investing in tourism tech, smart cities, and digital transformation...",
+    "healthcare": {
+      "description": "Andorra offers good healthcare services through public-private partnerships...",
+      "rank": "35",
+      "ambulance": "118"
+    },
+    "safety": {
+      "police": "110",
+      "rank": "20",
+      "description": "Andorra is a very safe country with low crime rates..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "Andorra Taxi"
+        ],
+        "websites": [
+          "https://andorrataxi.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Europcar",
+        "Hertz"
+      ],
+      "websites": [
+        "https://europcar.com",
+        "https://hertz.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Andbus"
+      ],
+      "websites": [
+        "https://andbus.net"
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com"
+      ],
+      "websites": [
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [],
+      "websites": []
+    },
+    "food_delivery": {
+      "apps": [],
+      "websites": []
+    },
+    "sim_networks": [
+      "Andorra Telecom"
+    ]
+  },
+  "Anguilla": {
+    "motto": "Unity, Strength and Endurance",
+    "anthem": "God Bless Anguilla",
+    "president": "Governor Julia Crouch",
+    "science_tech": "Anguilla focuses on tourism tech and marine sciences...",
+    "healthcare": {
+      "description": "Healthcare is limited but supported by regional partnerships...",
+      "rank": "140",
+      "ambulance": "911"
+    },
+    "safety": {
+      "police": "911",
+      "rank": "60",
+      "description": "Anguilla is relatively safe with low crime..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [],
+        "websites": []
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Hertz",
+        "Avis"
+      ],
+      "websites": [
+        "https://hertz.com",
+        "https://avis.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [],
+      "websites": []
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com"
+      ],
+      "websites": [
+        "https://booking.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [],
+      "websites": []
+    },
+    "food_delivery": {
+      "apps": [],
+      "websites": []
+    },
+    "sim_networks": [
+      "FLOW",
+      "Digicel"
+    ]
+  },
+  "Antarctica": {
+    "motto": "Research and Peace",
+    "anthem": "None",
+    "president": "No government (administered by Antarctic Treaty)",
+    "science_tech": "Antarctica is a hub for climate change research, glaciology, and astronomy...",
+    "healthcare": {
+      "description": "Healthcare is limited to research station facilities...",
+      "rank": "N/A",
+      "ambulance": "N/A"
+    },
+    "safety": {
+      "police": "N/A",
+      "rank": "N/A",
+      "description": "Safety depends on research station rules and environment..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [],
+        "websites": []
+      }
+    },
+    "car_rental": {
+      "apps": [],
+      "websites": []
+    },
+    "public_transport": {
+      "apps": [],
+      "websites": []
+    },
+    "hotels": {
+      "apps": [],
+      "websites": []
+    },
+    "online_stores": {
+      "apps": [],
+      "websites": []
+    },
+    "food_delivery": {
+      "apps": [],
+      "websites": []
+    },
+    "sim_networks": []
+  },
+  "Armenia": {
+    "motto": "One Nation, One Culture",
+    "anthem": "Mer Hayrenik",
+    "president": "Vahagn Khachaturyan",
+    "science_tech": "Armenia is progressing in IT, software development, and renewable energy...",
+    "healthcare": {
+      "description": "Armenia is modernizing healthcare with new hospitals and reforms...",
+      "rank": "115",
+      "ambulance": "103"
+    },
+    "safety": {
+      "police": "102",
+      "rank": "85",
+      "description": "Armenia is safe for visitors with low violent crime rates..."
+    },
+    "services": {
+      "taxi": {
+        "apps": [
+          "GG Taxi",
+          "Yandex Go"
+        ],
+        "websites": [
+          "https://ggtaxi.com",
+          "https://taxi.yandex.com"
+        ]
+      }
+    },
+    "car_rental": {
+      "apps": [
+        "Sixt",
+        "Rentalcars"
+      ],
+      "websites": [
+        "https://sixt.com",
+        "https://rentalcars.com"
+      ]
+    },
+    "public_transport": {
+      "apps": [
+        "Yerevan Transit",
+        "Moovit"
+      ],
+      "websites": [
+        "",
+        ""
+      ]
+    },
+    "hotels": {
+      "apps": [
+        "Booking.com",
+        "Airbnb"
+      ],
+      "websites": [
+        "https://booking.com",
+        "https://airbnb.com"
+      ]
+    },
+    "online_stores": {
+      "apps": [
+        "Menu.am",
+        "Sas.am"
+      ],
+      "websites": [
+        "https://menu.am",
+        "https://sas.am"
+      ]
+    },
+    "food_delivery": {
+      "apps": [
+        "Menu.am",
+        "Glovo"
+      ],
+      "websites": [
+        "https://menu.am",
+        "https://glovoapp.com"
+      ]
+    },
+    "sim_networks": [
+      "Viva-MTS",
+      "Ucom",
+      "Beeline Armenia"
+    ]
+  }
+}
+
+
+
+

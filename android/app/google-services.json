@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136936564305",
+    "project_id": "pathospy-c17e9",
+    "storage_bucket": "pathospy-c17e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136936564305:android:0ce115a05d20c8c23c3a70",
+        "android_client_info": {
+          "package_name": "com.example.pathospy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJbSM0Cbec6nsObYu61uLZhMHI8fRRHNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
